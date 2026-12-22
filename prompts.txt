@@ -1,0 +1,11 @@
+1. Brand Identity:
+"Create a cyberpunk neon hardware storefront brand identity called TechTreasure Showcase targeting developers and desk-setup enthusiasts."
+
+2. Section Headings & Body Copy:
+"Write concise hero copy, three product cards (keyboard, USB-C hub, monitor light), and value propositions for a single-page e-commerce site."
+
+3. Product Descriptions:
+"Draft 1-sentence technical product descriptions highlighting build quality, connectivity, and warranty."
+
+4. Contact Details:
+"Generate realistic placeholder support contact details and form validation messages for a student lab submission."

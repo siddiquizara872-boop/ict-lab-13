@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechTreasure Showcase | Cyberpunk Neon Store</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Internal CSS: page-specific highlight badge */
+    .neon-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid #00f5d4;
+      color: #00f5d4;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="#top" class="logo">TechTreasure<span>.io</span></a>
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#features">Specs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <span class="neon-badge">Fall 2026 Drop</span>
+      <h1>Next-Gen Hardware for Builders</h1>
+      <p>Curated mechanical keyboards, desk synth modules, and developer kits engineered for speed.</p>
+      <button id="toggle-theme-btn" type="button" class="btn-neon">Toggle Grid Glow</button>
+    </section>
+
+    <section id="products" class="section">
+      <h2>Featured Products</h2>
+      <div class="product-grid">
+        <article class="card">
+          <h3>CyberDeck 75 Keyboard</h3>
+          <p>Hot-swappable aluminum board with per-key RGB and low-latency wireless.</p>
+          <p class="price">$169</p>
+          <button type="button" class="btn-add" data-name="CyberDeck 75 Keyboard">Add to Bag</button>
+        </article>
+        <article class="card">
+          <h3>PulseDock USB-C Hub</h3>
+          <p>100W pass-through, dual 4K display output, and NVMe enclosure slot.</p>
+          <p class="price">$119</p>
+          <button type="button" class="btn-add" data-name="PulseDock USB-C Hub">Add to Bag</button>
+        </article>
+        <article class="card">
+          <h3>FluxLamp Studio Bar</h3>
+          <p>Asymmetric monitor light with rotary dimmer and CRI 97+ accuracy.</p>
+          <p class="price">$89</p>
+          <button type="button" class="btn-add" data-name="FluxLamp Studio Bar">Add to Bag</button>
+        </article>
+      </div>
+      <p id="cart-status" class="cart-status" aria-live="polite">Bag items: 0</p>
+    </section>
+
+    <section id="features" class="section">
+      <h2>Why TechTreasure</h2>
+      <ul class="feature-list">
+        <li>Tested firmware and open keymap profiles out of the box.</li>
+        <li>2-year hardware replacement warranty with fast dispatch.</li>
+        <!-- Inline CSS demonstration on a single element -->
+        <li style="color: #ff2a85; font-weight: 600;">Limited Founder Batch: Free express shipping on orders over $150.</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact &amp; Orders</h2>
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Inquiry</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn-neon">Send Message</button>
+        <p id="form-feedback" class="feedback" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>TechTreasure Showcase &bull; Karachi, Pakistan &bull; support@techtreasure.example</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
